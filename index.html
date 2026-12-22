@@ -1,5 +1,5 @@
 <!doctype html><html><head>
-<meta name="study-build" content="33"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<meta name="study-build" content="34"><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 
 <title>Study Hub</title><link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="favicon.ico?v=29"><link rel="icon" type="image/png" sizes="32x32" href="favicon.png?v=29"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=29"><script>
 if(location.protocol==='file:'){
@@ -451,7 +451,7 @@ body:has(#morePage[open]){overflow:hidden}
 </style>
 <aside hidden id="updatePanel"><button id="dismissUpdate" aria-label="Close settings">×</button><h2>Settings</h2>
 <div id="preferences">
-<section class="prefUpdate"><strong>Study Hub · v33</strong><p role="status" id="updateStatus"></p><div class="prefActions"><a class="btn" hidden id="applyUpdate">Update</a><button class="chip" id="retryUpdate">Check for updates</button></div></section>
+<section class="prefUpdate"><strong>Study Hub · v34</strong><p role="status" id="updateStatus"></p><div class="prefActions"><a class="btn" hidden id="applyUpdate">Update</a><button class="chip" id="retryUpdate">Check for updates</button></div></section>
 
 </div>
 <button id="moreSettings" class="prefLink" aria-haspopup="dialog">More Settings <span aria-hidden="true">›</span></button></aside>
@@ -1373,7 +1373,12 @@ const palettes={
   Blue:['#0062b6','#e1f1ff','#65c6ff','#153554'],
   Red:['#bb2540','#ffe9ec','#ff8996','#492436'],
   Purple:['#7432bf','#f2eaff','#c39aff','#382752'],
-  Yellow:['#865c00','#fff4c9','#ffda60','#40351e']
+  Yellow:['#865c00','#fff4c9','#ffda60','#40351e'],
+  Orange:['#b34700','#fff0e3','#ffa05c','#47301f'],
+  Pink:['#c21f6f','#ffe8f3','#ff8fc4','#4a2238'],
+  Teal:['#00717a','#dff6f7','#4fd8de','#12393d'],
+  Lime:['#4a7a00','#eef8d6','#b6e84f','#2f3b17'],
+  Graphite:['#4b5b78','#e8ecf3','#a9b8d6','#2a3347']
 };
 let selectedPalette=store.get('colorPreset','Normal');
 if(!Object.hasOwn(palettes,selectedPalette))selectedPalette='Normal';
@@ -1575,6 +1580,8 @@ load().then(route).catch(err=>{$('#app').innerHTML='<p class="empty">Could not l
 .setPair .iconbtn{align-self:center}
 .setActions{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:16px}
 #setEditor .plain,#retryUpdate{color:var(--brand);font-weight:700;padding:8px 0}
+#retryUpdate{padding:8px 16px;line-height:1.3}
+#closeMore{padding:8px 12px;margin-left:-8px;border-radius:var(--r-control);corner-shape:var(--curve)}
 #setEditor #resultText{min-height:210px}
 #setEditor #draftStatus{font-size:13px;margin:10px 0 0}
 @media(max-width:620px){.setFields{grid-template-columns:1fr}.setPair{grid-template-columns:1fr 32px}.setPair label:nth-child(2){grid-column:1/-1}.setPair button{grid-area:1/2}}
